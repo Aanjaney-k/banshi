@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BANSHI Women's Stitching Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #000;
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+
+        /* Header */
+        .header {
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid #222;
+            overflow: hidden;
+        }
+
+        /* Faded Background Logo */
+        .header::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            height: 300px;
+            background: url('banshi-logo.jpeg') no-repeat center;
+            background-size: contain;
+            opacity: 0.05;   /* Adjust fade here */
+            pointer-events: none;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .logo h2 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: 3px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            height: 70px;
+            width: auto;
+            display: block;
+        }
+
+        .nav {
+            position: relative;
+            z-index: 2;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .nav a:hover {
+            color: gold;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(to bottom, #000, #111);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 600px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: gold;
+            color: black;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ffd700;
+            transform: scale(1.05);
+        }
+
+        /* About */
+        .about {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            color: #bbb;
+            line-height: 1.6;
+        }
+
+        /* Size Chart */
+        .size-chart {
+            padding: 80px 20px;
+            background-color: #111;
+            text-align: center;
+        }
+
+        .size-chart h2 {
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            max-width: 800px;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            border: 1px solid #333;
+            padding: 12px;
+        }
+
+        table th {
+            background: #000;
+        }
+
+        table tr:hover {
+            background: #222;
+        }
+
+        /* Length Cards */
+        .length-section {
+            padding: 60px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            background: #000;
+        }
+
+        .card {
+            background: #111;
+            padding: 30px;
+            width: 250px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            transition: 0.4s;
+            animation: slideUp 1.5s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: gold;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #aaa;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 80px 20px;
+            text-align: center;
+            background: #111;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #222;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .header { flex-direction: column; gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="banshi-logo.jpeg" alt="Banshi Logo">
+            <h2>BANSHI</h2>
+        </div>
+        <div class="nav">
+            <a href="#about">About</a>
+            <a href="#size">Size Chart</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>Elegant Stitching. Perfect Fit.</h1>
+        <p>Premium custom women’s tailoring designed for comfort, elegance and confidence.</p>
+        <a href="#contact" class="btn">Book Now</a>
+    </div>
+
+    <div class="about" id="about">
+        <h2>About Banshi</h2>
+        <p>We specialize in custom stitching for Kurtis, Anarkalis and Designer Tops. Every piece is tailored with precision and love to match your perfect fit.</p>
+    </div>
+
+    <div class="size-chart" id="size">
+        <h2>Women's Size Chart (In Inches)</h2>
+        <table>
+            <tr>
+                <th>Size</th><th>Bust</th><th>Waist</th><th>Hip</th><th>Shoulder</th>
+            </tr>
+            <tr><td>XS (32)</td><td>32</td><td>26</td><td>34</td><td>13.5</td></tr>
+            <tr><td>S (34)</td><td>34</td><td>28</td><td>36</td><td>14</td></tr>
+            <tr><td>M (36)</td><td>36</td><td>30</td><td>38</td><td>14.5</td></tr>
+            <tr><td>L (38)</td><td>38</td><td>32</td><td>40</td><td>15</td></tr>
+            <tr><td>XL (40)</td><td>40</td><td>34</td><td>42</td><td>15.5</td></tr>
+            <tr><td>XXL (42)</td><td>42</td><td>36</td><td>44</td><td>16</td></tr>
+        </table>
+    </div>
+
+    <div class="length-section">
+        <div class="card">
+            <h3>Short Top</h3>
+            <p>24 – 26 inches</p>
+        </div>
+        <div class="card">
+            <h3>Kurti</h3>
+            <p>40 – 46 inches</p>
+        </div>
+        <div class="card">
+            <h3>Anarkali</h3>
+            <p>48 – 52 inches</p>
+        </div>
+    </div>
+
+    <div class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions about measurements or custom designs? Get in touch today.</p>
+        <a href="#" class="btn">Call Now</a>
+    </div>
+
+    <div class="footer">
+        © 2026 Banshi Women's Stitching Studio. All Rights Reserved.
+    </div>
+
+</body>
+</html>
